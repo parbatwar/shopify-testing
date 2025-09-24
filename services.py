@@ -6,7 +6,6 @@ dotenv.load_dotenv()
 
 API_KEY = os.getenv("APIKEY")
 STORE = os.getenv("STORE")
-
 BASE_URL = f"https://{STORE}/admin/api/2025-07/"
 HEADERS = {"X-Shopify-Access-Token": API_KEY}
 
